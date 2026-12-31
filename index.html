@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10131c"><title>限界回避 | 弾幕スレスレ回避</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar"><a class="brand" href="#" aria-label="限界回避">限界<span>回避</span></a><div class="topnote">DODGE THE EDGE <i></i> SURVIVE</div><button id="soundToggle" class="sound-button" aria-label="効果音を切り替え">♪ <span>ON</span></button></header>
+  <section class="game-frame" aria-label="弾幕スレスレ回避ゲーム">
+    <canvas id="game" aria-label="ゲーム画面"></canvas>
+    <div id="hud" class="hud hidden"><div class="hud-score"><small>SCORE</small><strong id="score">000000</strong></div><div class="hud-stat"><small>TIME</small><strong id="time">00:00</strong></div><div class="hud-stat"><small>COMBO</small><strong><b id="combo">0</b><em>×</em></strong></div><div class="hud-stat difficulty"><small>DANGER</small><strong id="level">1</strong></div></div>
+    <div class="frame-edge"></div>
+    <section id="titleScreen" class="screen title-screen"><div class="eyebrow"><span class="eyebrow-line"></span> ONE MORE SECOND <span class="eyebrow-line"></span></div><div class="hero"><div class="hero-copy"><h1>限界<span>回避</span></h1><p class="subtitle">弾幕スレスレ回避</p><p class="intro">かわすだけじゃ、ものたりない。<br>ギリギリをすり抜けて、限界を超えろ。</p></div><div class="hero-art"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="art-tag">NO. 001<br>「限界」</span><img src="assets/stand.png" alt="手描きキャラクター" class="hero-character"><span class="art-dot dot-a"></span><span class="art-dot dot-b"></span></div></div><div class="title-bottom"><div class="controls-hint"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span class="or">or</span><span class="mouse-icon">↔</span><span>ドラッグで移動</span></div><button id="startButton" class="primary-button">回避をはじめる <span>→</span></button></div><p class="microcopy">PC: WASD / 矢印キー / ドラッグ　　スマホ: 画面をドラッグ</p></section>
+    <section id="overScreen" class="screen over-screen hidden"><div class="over-inner"><div class="over-label"><span class="pulse-dot"></span> RUN ENDED</div><h2>GAME <span>OVER</span></h2><div class="over-character-wrap"><span class="over-ring"></span><img src="assets/dead.png" alt="倒れたキャラクター" class="over-character"></div><p class="final-label">FINAL SCORE</p><p id="finalScore" class="final-score">0</p><div class="result-stats"><div><small>生存時間</small><strong id="finalTime">00:00</strong></div><div><small>最大コンボ</small><strong id="finalCombo">0<span>×</span></strong></div><div><small>到達難易度</small><strong id="finalLevel">1</strong></div></div><div class="save-row"><label for="playerName">ランキング登録</label><div class="name-entry"><input id="playerName" maxlength="16" placeholder="プレイヤー名" autocomplete="nickname"><button id="saveButton">記録する <span>→</span></button></div><small id="saveStatus">名前を入力してスコアを保存</small></div><button id="retryButton" class="primary-button retry-button">もう一度挑戦 <span>↻</span></button></div><aside class="ranking"><div class="ranking-head"><span>TOP PLAYERS</span><b>RANKING</b></div><div id="rankingList" class="ranking-list"><p class="ranking-empty">ランキングを読み込みます…</p></div><div class="ranking-foot">限界は、まだその先に。</div></aside></section>
+    <div id="dodgeFlash" class="dodge-flash hidden">LIMIT BREAK <strong>限界回避！</strong><span id="dodgePoints">+250</span></div><div class="pause-mark hidden" id="pauseMark">Ⅱ</div>
+  </section>
+  <footer class="footer"><span>© GENKAI KAIHI</span><span>STAY CLOSE. STAY ALIVE.</span><span>EST. 2025 <b>✳</b></span></footer>
+</main><script src="game.js"></script>
+</body></html>
